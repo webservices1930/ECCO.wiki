@@ -1,4 +1,4 @@
-## Juan Sebastian Triana Perez
+## Juan Sebastián Triana Pérez
 
 <img src= "https://i.ibb.co/7YDtvL8/Whats-App-Image-2019-07-15-at-5-45-35-PM.jpg" width="200" height="250"/>
 
