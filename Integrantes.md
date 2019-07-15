@@ -12,7 +12,7 @@ Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego 
 
 ## Randy Darrell
 
-## Juan Sebastián Gonzalez
+## Juan Sebastián González
 
 
 
