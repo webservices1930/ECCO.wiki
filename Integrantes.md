@@ -1,5 +1,3 @@
-# Integrantes
-
 ## Juan Sebastian Triana Perez
 
 <img src= "https://i.ibb.co/18gy9v1/Sebastian-Triana.png" width="200" height="200"/>
