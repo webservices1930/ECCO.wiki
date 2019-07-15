@@ -9,6 +9,6 @@ Nos hacemos llamar 4Clover, somos un grupo de cuatro estudiantes de ingeniería 
 
 # Logo grupo
 
-<img src= "https://i.ibb.co/SKtjCNk/Logo.png" width="400" height="250"/>
+<img src= "https://i.ibb.co/SKtjCNk/Logo.png" width="300" height="250"/>
 
 # Logo proyecto 
