@@ -1,0 +1,17 @@
+# Integrantes
+
+## Juan Sebastian Triana Perez
+
+<img src= "https://i.ibb.co/18gy9v1/Sebastian-Triana.png" width="200" height="200"/>
+
+Estudie la primaria en el Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso octavo semestre de esta carrera, los énfasis por los que estoy interesado son: construcción de software y sistemas de información. Me gusta tocar la guitarra, ver muchas series y jugar videojuegos.
+
+## Jhonny Alexander Parra Barrera
+
+<img src= "https://i.ibb.co/DW4gVyQ/image-2019-01-30.jpg" width="200" height="200"/>
+
+Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego de graduarme del colegio escojí la carrera de ingeniería de sistemas ya que me gustaba el mundo de la computación, o eso decía yo, ya que nunca había tenido la oportunidad de programar. Actualmente soy estudiante de la Pontificia Universidad Javeriana y me encuentro en octavo semestre. Me gustan los esports, los videojuegos retro, el cine y las series de televisión.
+
+## Randy Darrell
+
+## Sebastián Gonzales
