@@ -1,6 +1,6 @@
 ## Juan Sebastian Triana Perez
 
-<img src= "https://i.ibb.co/18gy9v1/Sebastian-Triana.png" width="200" height="200"/>
+<img src= "https://i.ibb.co/7YDtvL8/Whats-App-Image-2019-07-15-at-5-45-35-PM.jpg" width="200" height="200"/>
 
 Estudie la primaria en el Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso octavo semestre de esta carrera, los énfasis por los que estoy interesado son: construcción de software y sistemas de información. Me gusta tocar la guitarra, ver muchas series y jugar videojuegos.
 
