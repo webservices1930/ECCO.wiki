@@ -12,4 +12,8 @@ Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego 
 
 ## Randy Darrell
 
-## Sebastián Gonzales
+## Juan Sebastián Gonzalez
+
+
+
+Tengo 19 años, nací en Tunja, Boyacá. Estudié en el colegio Gimnasio Campestre del Norte. Actualmente estudio Ingeniería de sistemas en la Pontificia Universidad Javeriana, curso octavo semestre y estoy haciendo mis líneas de énfasis en Sistemas de información-Construcción de software. Me gusta ver películas y practicar deportes. 
