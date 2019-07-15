@@ -6,3 +6,7 @@ turismo ecológico y las personas interesadas en acceder a dichos servicios.
 # ¿Quienes somos?
 
 Nos hacemos llamar 4Clover, somos un grupo de cuatro estudiantes de ingeniería de sistemas de octavo semestre de la Pontificia Universidad Javeriana interesados en el desarrollo de servicios web y paginas web. Nos gusta programar y aprovechar el tiempo.
+
+# Logo grupo
+
+# Logo proyecto 
