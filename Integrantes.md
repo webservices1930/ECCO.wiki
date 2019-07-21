@@ -12,6 +12,10 @@ Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego 
 
 ## Randy Darrell
 
+<img src= "https://i.ibb.co/zQKpz38/randy.jpg" width="200" height="250"/>
+
+
+
 ## Juan Sebastián González
 
 <img src= "https://i.ibb.co/5WprMpC/Whats-App-Image-2019-07-15-at-6-27-10-PM.jpg" width="200" height="250"/>
