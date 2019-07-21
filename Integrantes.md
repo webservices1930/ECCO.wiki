@@ -14,7 +14,7 @@ Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego 
 
 <img src= "https://i.ibb.co/zQKpz38/randy.jpg" width="200" height="250"/>
 
-
+Tengo 18 años, nací en Bogotá, cundinamarca. Estudié en siete colegios diferentes y finalmente me gradué del colegio salesiano san jose,ubicado en mosquera. Actualmente estudio Ingeniería de sistemas en la Pontificia Universidad Javeriana, curso octavo semestre con  énfasis en redes, construcción de software y computación gráfica. Tengo una gran pasión por la música y el arte en general.
 
 ## Juan Sebastián González
 
