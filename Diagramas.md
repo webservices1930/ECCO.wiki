@@ -1,4 +1,3 @@
 # Diagrama de casos de uso
-![Alt text](ECCO/Documentación/Diagrama de clases.svg)
-<img src="ECCO/Documentación/Diagrama de clases.svg">
+![Diagrama de clases](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20clases.svg)
 # Diagrama de clases
