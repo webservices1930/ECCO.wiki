@@ -1,3 +1,4 @@
 # Diagrama de casos de uso
-![Diagrama de clases](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20clases.svg)
+![Diagrama de casos de uso](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20casos%20de%20uso.svg)
 # Diagrama de clases
+![Diagrama de clases](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20clases.svg)
