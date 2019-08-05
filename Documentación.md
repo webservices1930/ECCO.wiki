@@ -4,3 +4,4 @@
 ![Diagrama de clases](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20clases.svg)
 # Diagrama de despliegue
 ![Diagrama de despliegue](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20despliegue.svg)
+![Diagrama de componentes](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20componentes.svg)
