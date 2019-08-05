@@ -5,4 +5,4 @@
 # Diagrama de despliegue
 ![Diagrama de despliegue](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20despliegue.svg)
 # Diagrama de componentes
-![Diagrama de componentes](https://github.com/webservices1930/ECCO/blob/Documentación/Documentación/Diagrama%20de%20componentes.svg)
+![Diagrama de componentes](https://github.com/webservices1930/ECCO/blob/Documentaci%C3%B3n/Documentaci%C3%B3n/Diagrama%20de%20componentes.svg)
